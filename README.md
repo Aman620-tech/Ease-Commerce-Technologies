@@ -43,7 +43,7 @@ A production-ready backend + frontend for managing shipments across multiple cou
 ```bash
 # 1. Clone
 git clone <repo-url>
-cd courier-platform
+cd Ease-Commerce-Technologies
 
 # 2. Copy env file
 cp backend/.env.example backend/.env
